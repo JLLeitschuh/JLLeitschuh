@@ -31,7 +31,7 @@ MCPwned weaponizes a widely overlooked MCP-spec weakness, browser-based DNS rebi
 
 #### Recordings
 
-- BSidesSF - March 2026 - [BSidesSF 2026 - MCPwned: Hacking MCP Servers with One Skeleton Key Vulnerability](https://www.youtube.com/watch?v=4_Om7f_2dro)
+- ⭐ BSidesSF - March 2026 - [BSidesSF 2026 - MCPwned: Hacking MCP Servers with One Skeleton Key Vulnerability](https://www.youtube.com/watch?v=4_Om7f_2dro) ⭐
 - MCP Dev Summit North America, New York - April 2026 - [MCPwned: Hacking MCP Servers With One Skeleton Key Vulnerability - Jonathan Leitschuh, Independent](https://www.youtube.com/watch?v=baardVGG3v0)
 
 ### Scaling the Security Researcher to Eliminate OSS Vulnerabilities Once and For All
